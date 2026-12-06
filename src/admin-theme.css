@@ -1,0 +1,9 @@
+/*
+ * The packaged dashboard keeps its own design. The site brands it with one
+ * thing — its accent, per appearance (INTEGRATION.md §10). Tally Light's accent
+ * is tally red, a deep colour carrying white text; on the dark dashboard a
+ * lighter coral of the same red keeps the contrast. Owner monogram, primary
+ * buttons, Confirm, focus rings, selection and the schedule's "now" line follow it.
+ */
+:root .pbe-admin[data-mode='light'] { --pbe-accent: #c51f2d; --pbe-accent-text: #ffffff; } /* white on tally red ≈5.7:1 */
+:root .pbe-admin[data-mode='dark']  { --pbe-accent: #ff8f8f; --pbe-accent-text: #0f1d26; } /* ink on coral ≈8.6:1 */
